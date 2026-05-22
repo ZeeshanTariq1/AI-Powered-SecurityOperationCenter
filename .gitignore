@@ -1,0 +1,35 @@
+# Frontend dependencies — do NOT upload to GitHub
+frontend/node_modules/
+
+# ML files — too large for GitHub (700MB dataset, trained model)
+ml/input.csv
+ml/model.joblib
+ml/__pycache__/
+ml/*.pyc
+
+# Backend sensitive files
+backend/__pycache__/
+backend/.env
+backend/*.pyc
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Environment files — never upload these
+.env
+.env.local
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
